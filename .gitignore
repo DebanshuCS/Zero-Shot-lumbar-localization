@@ -1,0 +1,35 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+
+# Model checkpoints, weights, and training logs
+runs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.log
+*.out
+
+# Datasets, patient images, and generated outputs (keep private & under GitHub size limits)
+dataset/
+lumos/
+lumos_registered/
+Inferenced_LUMOS/
+prepared_annotations/
+splits/
+*.Dcm
+*.dcm
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.xlsx
+*.tar.gz
+*.zip
